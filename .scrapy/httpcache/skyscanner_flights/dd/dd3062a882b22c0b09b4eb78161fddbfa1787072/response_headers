@@ -1,0 +1,24 @@
+Content-Length: 708
+Content-Type: text/html
+Last-Modified: Mon, 12 Jan 2026 09:34:56 GMT
+X-Amz-Server-Side-Encryption: AES256
+X-Amz-Version-Id: YC0ChCaaoWG6zwNxse1myyBu0JCddoyQ
+Accept-Ranges: bytes
+Server: AmazonS3
+Date: Thu, 15 Jan 2026 03:43:54 GMT
+Cache-Control: public, max-age=86400
+Etag: "927f56b19a97743bc541f7cbd2389ed6"
+Vary: accept-encoding
+Vary: Origin
+X-Cache: Hit from cloudfront
+Via: 1.1 1a13e7eab052ca1385ed4a99b26ac9e2.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DEL51-P7
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: scr8m8AwyGquAPX-Iiv5ZaW7UY8DyNIcXNHfG5bRFiJPnC5wHyMONQ==
+Age: 11235
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Timing-Allow-Origin: *

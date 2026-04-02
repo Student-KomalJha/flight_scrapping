@@ -1,0 +1,20 @@
+Content-Length: 168
+Content-Type: text/html
+Server: istio-envoy
+Date: Mon, 05 Jan 2026 10:52:37 GMT
+Set-Cookie: _pxhd=NDEDNQp7HBf3hCjp63ny-12KvtCvQo5ifEpvVuzrigf0OgVyNJ-jAK03G/acu4HS7E1UpKyJ71/JOtq6iNOCIg==:xf5Gl/bQA6/qPZ0JCZg2nt/fskgcdvtZg4ncrGAL6SH96kC45s7lyayPw6NbsLyP4NVmBYWJb4bwZusi1D7DUZ2C5jmGCaK5T7KqJqGXU-U=; Expires=Tue, 05-Jan-27 10:52:37 GMT; Path=/
+Location: /sttc/px/captcha-v2/index.html?url=L3RyYW5zcG9ydC9mbGlnaHRzL0RFTC9CT00vMjAyNTAxMjUvMjAyNTAxMjUvP2FkdWx0c3YyPTEmY2FiaW5jbGFzcz1lY29ub215JnJ0bj0x&uuid=a6578892-ea24-11f0-ac8d-35e2dc7f54c0&vid=
+X-Microsite: acorn
+X-Request-Handler-Origin-Region: ap-southeast-1
+X-Envoy-Upstream-Service-Time: 106
+X-Cache: Miss from cloudfront
+Via: 1.1 72a3ed06e7082822e954f6301af7624a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DEL51-P7
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: Z35JKqAT9BFE9bTbAeq6_mTlyTnKD5nmeH5Vpc11hdzRpQw0BXMZfg==
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Accept-Ch: Sec-CH-UA-Model
